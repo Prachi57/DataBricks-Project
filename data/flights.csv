@@ -1,0 +1,4 @@
+flight_id,carrier_id,origin,destination,distance,delay_minutes,flight_date
+1,100,JFK,LAX,2475,5,2025-01-01
+2,101,LAX,JFK,2475,-3,2025-01-02
+3,100,ORD,MIA,1197,45,2025-01-03

@@ -1,0 +1,4 @@
+passenger_id,name,age,gender,nationality
+201,Alice,25,F,US
+202,Bob,40,M,UK
+203,Charlie,-1,X,IN

@@ -1,0 +1,4 @@
+booking_id,flight_id,passenger_id,price,bags,fare_class,channel
+1,1,201,300,1,Economy,Online
+2,2,202,450,2,Business,Offline
+3,3,203,120,0,Economy,Online
